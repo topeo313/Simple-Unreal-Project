@@ -13,8 +13,7 @@ Unreal Game TODOs:
 		-https://www.youtube.com/watch?v=u-DAmtYVSSI&list=PL7PH1WCMqwcrvXH4uj4y9fmSbcXVerY2X		
 		-https://www.youtube.com/watch?v=UuqKC0AgeXU						
 		-State Tree Tutorials:
-			-https://www.youtube.com/watch?v=2X1xw_mjfA4
-			-https://www.youtube.com/watch?v=JYqYxVHSs6s&list=PLoReGgpfex3wIUKTauEf_PdQ9UU5ODG2F
+			-https://www.youtube.com/watch?v=2X1xw_mjfA4			
 			-https://www.youtube.com/watch?v=TrmXseIPU3k&list=PLoReGgpfex3x73FUEWY1W0HGXVGsFAw5E
 			-https://www.youtube.com/watch?v=yMAUQqPVoXU&list=PLcGTXHTill5RpSVZwVn_xRS-3C23WT1eM
 			-https://www.youtube.com/watch?v=AM9toIQTSyM
