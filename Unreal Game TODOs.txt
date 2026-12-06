@@ -3,7 +3,46 @@ Unreal Game TODOs:
 -Work on Grux (or whoever ends up being the enemy)
 	-Use version with lava textures (can his texture color be changed to green?)
 	-Animations
-	-State Machine
+	-AI State Tree Logic
+		-NavMesh needed on level?
+		-Interval: Every tick? Or maybe, say, 250 milliseconds?
+		-Global Task: SetIsInAttackRange
+			-Check distance squared instead of distance for optimization (avoids needless square root calculations)
+		-Events: OnAttackHit, OnDeath
+		-Move To Player
+			-If outside attack range, go to player until within attack range. Once within attack range, set IsInAttackRange to true.
+		-Decide Combat Action
+			-Entrance criteria: In Attack range
+			-Input: Object reference to Player Character BP, Object reference to Enemy Character BP			
+			-Use utility-based scoring system?
+				-Check Enemy's Current Health and Player's Current Health
+					-Case 1: Enemy health greater than half, Player health greater than half: slight bias toward Attack
+					-Case 2: Enemy health greater than half, Player health less than half: heavy bias toward Attack
+					-Case 3: Enemy health less than half, Player health less than half: slight bias toward Defend 
+					-Case 4: Enemy health less than half, Player health greater than half: heavy bias toward Defend
+					-If Player is Attack, Block, or Dodge cooldown, slight bias toward Attack
+					-If Player is Heavy Attack cooldown, heavy bias toward Attack
+				-Check Player's Current State
+					-If in Attack, slight bias toward Defend
+					-If in Heavy Attack, heavy bias toward Defend
+					-If in Dodge, slight bias toward Attack
+					-If in Block, heavy bias toward Attack
+				-Determine which state has the higher score. To make things less predictable, also add a small random factor (maybe in range of [-0.2, +0.2])
+				-If OnAttackHit/OnDeath, perform necessary animations
+				-If at any point the Player falls outside attack range, go back to Move To Player state				
+			-Attack
+				-Entrance criteria: Attack has higher utility score
+				-Utility calculations
+					-Attack/Attack Combo
+					-Heavy Attack/Swipe
+				-If OnAttackHit/OnDeath, perform necessary animations
+				-If at any point the Player falls outside attack range, go back to Move To Player state
+			-Defend
+				-Entrance criteria: Defense has higher utility score
+				-Utility calculations
+					-Block					
+					-Jump Attack			
+					-Retreat
 	-Unreal Engine 5 AI Tutorials:
 		-https://www.youtube.com/watch?v=-t3PbGRazKg&list=PLNwKK6OwH7eW1n49TW6-FmiZhqRn97cRy				
 		-https://www.youtube.com/watch?v=AM9toIQTSyM&list=PLIP5nRgAhTrbndoqdJwTjJvlg0OIRzg-l&index=3
