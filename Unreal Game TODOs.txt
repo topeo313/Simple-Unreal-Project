@@ -22,6 +22,19 @@ Unreal Game TODOs:
 			https://www.youtube.com/watch?v=Qq_xX1JCreI
 			https://www.youtube.com/watch?v=a3bHkVDZuYU&t=2323s
 -Work on Player/Enemy combat
+    -Use the following Fab Marketplace Animations:
+        -Primary_Attack_LA
+        -Primary_Attack_RA
+        -DoublePain
+        -Stampede/Stampede_Knockup
+    -Use following Mixamo animations:
+        -Mutant Swiping (both original and Mirror)
+        -Mutant Punch (both original and Mirror)
+        -Dual Weapon Combo
+        -Sword and Shield Death (or Zombie Death or Falling Back Death)
+        -Sword and Shield Attack (maybe)   
+        -Thrust Slash (maybe)     
+        -Jump Attack or Mutant Jump Attack (maybe)
 	-Collisions
 	-Hit animations
 	-Death animations
