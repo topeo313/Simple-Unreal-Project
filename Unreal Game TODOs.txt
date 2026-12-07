@@ -1,10 +1,10 @@
 Unreal Game TODOs:
 
 -Work on Grux (or whoever ends up being the enemy)
-	-Use version with lava textures (can his texture color be changed to green?)
+	*Use version with lava textures (can his texture color be changed to green?)
+    -NavMesh needed on level?	
 	-Animations
-	-AI State Tree Logic
-		-NavMesh needed on level?
+	-AI State Tree Logic		
 		-Interval: Every tick? Or maybe, say, 250 milliseconds?
 		-Global Task: SetIsInAttackRange
 			-Check distance squared instead of distance for optimization (avoids needless square root calculations)
