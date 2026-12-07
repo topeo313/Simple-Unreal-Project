@@ -45,7 +45,7 @@ Unreal Game TODOs:
 			-Defend
 				-Entrance criteria: Defense has higher utility score
 				-Utility calculations
-					-Block
+					-Block (Look into using Frame 11, 0.37, 42.99% of DoublePain Animation Sequence)
 						-Slight bonus if Player health is less than Enemy health
 					-Jump Attack (or maybe Punch/Push back instead)
 						-Slight bonus if Player health is less than Enemy health AND Player is attacking Enemy
