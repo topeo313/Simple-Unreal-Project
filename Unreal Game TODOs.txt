@@ -15,6 +15,7 @@ Unreal Game TODOs:
 			-Entrance criteria: In Attack range
 			-Input: Object reference to Player Character BP, Object reference to Enemy Character BP			
 			-Use utility-based scoring system?
+				-Start with random number as base score (maybe in range of [0, 1]), then add onto that based on other factors
 				-Check Enemy's Current Health and Player's Current Health
 					-Case 1: Enemy health greater than half, Player health greater than half: slight bias toward Attack
 					-Case 2: Enemy health greater than half, Player health less than half: heavy bias toward Attack
@@ -33,16 +34,23 @@ Unreal Game TODOs:
 			-Attack
 				-Entrance criteria: Attack has higher utility score
 				-Utility calculations
-					-Attack/Attack Combo
+					-Attack
+						-Slight bonus is Player health is greater than Enemy Health
+					-Attack Combo
+						-Slight bonus is Player health is greater than Enemy Health AND Enemy is in cooldown
 					-Heavy Attack/Swipe
+						-Slight bonus if Player health is greater than Enemy health AND Heavy Attack stamina is more than half full
 				-If OnAttackHit/OnDeath, perform necessary animations
 				-If at any point the Player falls outside attack range, go back to Move To Player state
 			-Defend
 				-Entrance criteria: Defense has higher utility score
 				-Utility calculations
-					-Block					
-					-Jump Attack			
+					-Block
+						-Slight bonus if Player health is less than Enemy health
+					-Jump Attack (or maybe Punch/Push back instead)
+						-Slight bonus if Player health is less than Enemy health AND Player is attacking Enemy
 					-Retreat
+						-Slight bonus if Player health is less than Enemy health AND Enemy health is less than half
 	-Unreal Engine 5 AI Tutorials:
 		-https://www.youtube.com/watch?v=-t3PbGRazKg&list=PLNwKK6OwH7eW1n49TW6-FmiZhqRn97cRy				
 		-https://www.youtube.com/watch?v=AM9toIQTSyM&list=PLIP5nRgAhTrbndoqdJwTjJvlg0OIRzg-l&index=3
