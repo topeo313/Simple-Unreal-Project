@@ -2,8 +2,10 @@ Unreal Game TODOs:
 
 -Work on Grux (or whoever ends up being the enemy)
 	*Use version with lava textures (can his texture color be changed to green?)
-    -NavMesh needed on level?	
+    	*Add NavMesh		
 	-Animations
+	*Be mindful of case where Enemy can get within attack range, and Player can walk around to back of Enemy and Enemy just stays in place
+		-Potential ways around this: Player movement is slowed, Player can only face forward while moving, force the Player to stay a certain distance from the Enemy
 	-AI State Tree Logic		
 		-Interval: Every tick? Or maybe, say, 250 milliseconds?
 		-Global Task: SetIsInAttackRange
