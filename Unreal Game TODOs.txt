@@ -1,18 +1,10 @@
 Unreal Game TODOs:
 
 -Work on Grux (or whoever ends up being the enemy)
-	*Use version with lava textures (can his texture color be changed to green?)
-    	*Add NavMesh		
-	-Animations
-	*Be mindful of case where Enemy can get within attack range, and Player can walk around to back of Enemy and Enemy just stays in place
-		-Potential ways around this: Player movement is slowed, Player can only face forward while moving, force the Player to stay a certain distance from the Enemy
-	-AI State Tree Logic		
-		-Interval: Every tick? Or maybe, say, 250 milliseconds?
-		-Global Task: SetIsInAttackRange
-			-Check distance squared instead of distance for optimization (avoids needless square root calculations)
+	-AI State Tree Logic
+		-When Player attacks, move player slightly forward and enemy slightly back (or vice versa). Maybe add brief backward jog animation on collision		
+		-If Player hits sphere collider, stop running/moving? Or better yet, refactor movement so that it's only forward facing (even when moving backward, and moving left/right would lead to strafing
 		-Events: OnAttackHit, OnDeath
-		-Move To Player
-			-If outside attack range, go to player until within attack range. Once within attack range, set IsInAttackRange to true.
 		-Decide Combat Action
 			-Entrance criteria: In Attack range
 			-Input: Object reference to Player Character BP, Object reference to Enemy Character BP			
