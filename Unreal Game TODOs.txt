@@ -45,34 +45,13 @@ Unreal Game TODOs:
 						-Slight bonus if Player health is less than Enemy health AND Player is attacking Enemy
 					-Retreat
 						-Slight bonus if Player health is less than Enemy health AND Enemy health is less than half
-	-Unreal Engine 5 AI Tutorials:
-		-https://www.youtube.com/watch?v=-t3PbGRazKg&list=PLNwKK6OwH7eW1n49TW6-FmiZhqRn97cRy				
-		-https://www.youtube.com/watch?v=AM9toIQTSyM&list=PLIP5nRgAhTrbndoqdJwTjJvlg0OIRzg-l&index=3
-		-https://www.youtube.com/watch?v=731VTm-GQf0
-		-https://www.youtube.com/watch?v=IDZh0epFTRY&list=PL4G2bSPE_8uklDwraUCMKHRk2ZiW29R6e				
-		-https://www.youtube.com/watch?v=RoiWZPNowPA		
-		-https://www.youtube.com/watch?v=u-DAmtYVSSI&list=PL7PH1WCMqwcrvXH4uj4y9fmSbcXVerY2X		
-		-https://www.youtube.com/watch?v=UuqKC0AgeXU						
-		-State Tree Tutorials:
-			-https://www.youtube.com/watch?v=2X1xw_mjfA4			
-			-https://www.youtube.com/watch?v=TrmXseIPU3k&list=PLoReGgpfex3x73FUEWY1W0HGXVGsFAw5E
-			-https://www.youtube.com/watch?v=yMAUQqPVoXU&list=PLcGTXHTill5RpSVZwVn_xRS-3C23WT1eM
-			-https://www.youtube.com/watch?v=AM9toIQTSyM
-		-For reference:
-			https://www.youtube.com/watch?v=PrHKzKQdZxY
-			https://www.youtube.com/watch?v=Qq_xX1JCreI
-			https://www.youtube.com/watch?v=a3bHkVDZuYU&t=2323s
 -Work on Player/Enemy combat
     -Use the following Fab Marketplace Animations:
-        *Primary_Attack_LA
-        *Primary_Attack_RA
-        *DoublePain
-        *Stampede/Stampede_Knockup
 	-Blocking (DoublePain pose without the attack)
 	-Collisions
 	-Hit animations
 	-Death animations
-	https://www.youtube.com/watch?v=EQe6iyO5s0Y
+	-https://www.youtube.com/watch?v=EQe6iyO5s0Y
 -Add capability to lock onto enemy
 	-Should basically be the same movement as Blocking (just without bringing up the shield)
 -Implement radius-based Dodge
@@ -81,7 +60,7 @@ Unreal Game TODOs:
 		-If incoming enemy attack is a basic melee attack, dodge backwards
 		-If incoming enemy attack is a special attack straight down the middle, dodge to the left/right
 		-Make sure this can be handled when the player is both Idle and Moving (and whether they're Blocking or not Blocking)
--Work on actual Level (Megascans package?)
+-Work on actual Level (Dark Ruins Megascans package?)
 	-Add Greystone's Ability_Q for opening pose
 	-Find corresponding opening pose for Grux/enemy (should they jump out of green mist first?)
 	-Confirm if the green mist can be changed to red
@@ -95,3 +74,24 @@ Unreal Game TODOs:
 
 -Potential cleanup/polish tasks:
 	-To make things faster-paced and more fluid, consider speeding up the play rate of some of the animations (i.e. increasing the Play Rate) and/or increasing the buffer time between new attacks. Also clean up transitions/blend out times for attacks. Also clean up movement/interpolation when attacking
+	-Consider maybe adding a "Rotate toward Player" global task for the Enemy (and maybe play the Enemy's Jog_Bwd animation when rotating in place)
+
+
+
+-Unreal Engine 5 AI Tutorials:
+	-https://www.youtube.com/watch?v=-t3PbGRazKg&list=PLNwKK6OwH7eW1n49TW6-FmiZhqRn97cRy				
+	-https://www.youtube.com/watch?v=AM9toIQTSyM&list=PLIP5nRgAhTrbndoqdJwTjJvlg0OIRzg-l&index=3
+	-https://www.youtube.com/watch?v=731VTm-GQf0
+	-https://www.youtube.com/watch?v=IDZh0epFTRY&list=PL4G2bSPE_8uklDwraUCMKHRk2ZiW29R6e				
+	-https://www.youtube.com/watch?v=RoiWZPNowPA		
+	-https://www.youtube.com/watch?v=u-DAmtYVSSI&list=PL7PH1WCMqwcrvXH4uj4y9fmSbcXVerY2X		
+	-https://www.youtube.com/watch?v=UuqKC0AgeXU						
+	-State Tree Tutorials:
+		-https://www.youtube.com/watch?v=2X1xw_mjfA4			
+		-https://www.youtube.com/watch?v=TrmXseIPU3k&list=PLoReGgpfex3x73FUEWY1W0HGXVGsFAw5E
+		-https://www.youtube.com/watch?v=yMAUQqPVoXU&list=PLcGTXHTill5RpSVZwVn_xRS-3C23WT1eM
+		-https://www.youtube.com/watch?v=AM9toIQTSyM
+	-For reference:
+		-https://www.youtube.com/watch?v=PrHKzKQdZxY
+		-https://www.youtube.com/watch?v=Qq_xX1JCreI
+		-https://www.youtube.com/watch?v=a3bHkVDZuYU&t=2323s
