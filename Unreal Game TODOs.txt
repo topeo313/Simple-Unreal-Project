@@ -46,7 +46,6 @@ Unreal Game TODOs:
 					-Retreat
 						-Slight bonus if Player health is less than Enemy health AND Enemy health is less than half
 -Work on Player/Enemy combat
-    -Use the following Fab Marketplace Animations:
 	-Blocking (DoublePain pose without the attack)
 	-Collisions
 	-Hit animations
