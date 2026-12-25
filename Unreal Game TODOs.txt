@@ -39,15 +39,22 @@ Unreal Game TODOs:
 			-Defend
 				-Entrance criteria: Defense has higher utility score
 				-Utility calculations
-					-Block (Look into using Frame 11, 0.37, 42.99% of DoublePain Animation Sequence)
-						-Slight bonus if Player health is less than Enemy health
-					-Jump Attack (or maybe Punch/Push back instead)
-						-Slight bonus if Player health is less than Enemy health AND Player is attacking Enemy
-					-Retreat
+					-Block/Retreat (Look into using Frame 11, 0.37, 42.99% of DoublePain Animation Sequence)
 						-Slight bonus if Player health is less than Enemy health AND Enemy health is less than half
+					-Push Back
+						-Slight bonus if Player health is less than Enemy health AND Player is attacking Enemy
+						
 -Work on Player/Enemy combat
-	-Blocking
 	-Collisions
+		-Player properties to track:
+			-If attacking
+			-If blocking
+			-If dodging (dodging left, dodging right)
+		-Enemy properties to track:
+			-If attacking
+				-If swing 3
+				-If ultimate attack
+			
 	-Hit animations
 	-Death animations
 	-https://www.youtube.com/watch?v=EQe6iyO5s0Y
@@ -67,7 +74,10 @@ Unreal Game TODOs:
 
 -Potential cleanup/polish tasks:
 	-To make things faster-paced and more fluid, consider speeding up the play rate of some of the animations (i.e. increasing the Play Rate) and/or increasing the buffer time between new attacks. Also clean up transitions/blend out times for attacks. Also clean up movement/interpolation when attacking
+	-Maybe slightly reduce combo window time (for both regular and heavy attacks)
 	-Add "soul siphoning functionality" (i.e. the ability to repel or pull in the Player. Repel if low on health and Player health is high. Pull if high on health and Player health is low).
+		-Reduce push/pull intensity if in block mode
+	-Add an occasional "slo-mo" effect for dodging
 
 
 -Unreal Engine 5 AI Tutorials:
