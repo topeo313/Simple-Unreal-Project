@@ -46,19 +46,13 @@ Unreal Game TODOs:
 					-Retreat
 						-Slight bonus if Player health is less than Enemy health AND Enemy health is less than half
 -Work on Player/Enemy combat
-	-Blocking (DoublePain pose without the attack)
+	-Blocking
 	-Collisions
 	-Hit animations
 	-Death animations
 	-https://www.youtube.com/watch?v=EQe6iyO5s0Y
 -Add capability to lock onto enemy
 	-Should basically be the same movement as Blocking (just without bringing up the shield)
--Implement radius-based Dodge
-	-Try incorporating Mixamo-based rolling/evasion, if it isn't too much trouble
-	-When dodge is clicked, look at incoming attacks in radius
-		-If incoming enemy attack is a basic melee attack, dodge backwards
-		-If incoming enemy attack is a special attack straight down the middle, dodge to the left/right
-		-Make sure this can be handled when the player is both Idle and Moving (and whether they're Blocking or not Blocking)
 -Work on actual Level (Dark Ruins Megascans package?)
 	-Add Greystone's Ability_Q for opening pose
 	-Find corresponding opening pose for Grux/enemy (should they jump out of green mist first?)
@@ -73,8 +67,7 @@ Unreal Game TODOs:
 
 -Potential cleanup/polish tasks:
 	-To make things faster-paced and more fluid, consider speeding up the play rate of some of the animations (i.e. increasing the Play Rate) and/or increasing the buffer time between new attacks. Also clean up transitions/blend out times for attacks. Also clean up movement/interpolation when attacking
-	-Consider maybe adding a "Rotate toward Player" global task for the Enemy (and maybe play the Enemy's Jog_Bwd animation when rotating in place)
-
+	-Add "soul siphoning functionality" (i.e. the ability to repel or pull in the Player. Repel if low on health and Player health is high. Pull if high on health and Player health is low).
 
 
 -Unreal Engine 5 AI Tutorials:
