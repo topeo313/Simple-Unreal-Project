@@ -46,6 +46,14 @@ Unreal Game TODOs:
 						
 -Work on Player/Enemy combat
 	-Collisions
+		1. Attach a Collision Shape: Add a Box Collision or Capsule Collision component as a child of your weapon mesh, sized to match the blade or striking area.
+		2. Default to Disabled: Set its default collision preset to No Collision so the weapon doesn't deal damage while the character is just walking around.
+		3. Toggle via Anim Notify State: Create an Anim Notify State (e.g., ANS_MeleeHitbox) and place it across the exact swing frames of your attack montage.
+			• Notify Begin: Set the weapon hitbox collision to Query Only (No Physics Collision).
+			• Notify End: Set the collision back to No Collision and clear your array of damaged actors.
+		4. Track Hit Actors: Inside your On Component Begin Overlap event, store every Other Actor you hit inside an Array (or Set) so a single swing doesn't damage the same enemy multiple times if the hitbox leaves and re-enters their capsule.
+
+
 		-Player properties to track:
 			-If attacking
 			-If blocking
