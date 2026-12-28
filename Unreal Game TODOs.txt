@@ -46,14 +46,8 @@ Unreal Game TODOs:
 						
 -Work on Player/Enemy combat
 	-Collisions
-		1. Attach a Collision Shape: Add a Box Collision or Capsule Collision component as a child of your weapon mesh, sized to match the blade or striking area.
-		2. Default to Disabled: Set its default collision preset to No Collision so the weapon doesn't deal damage while the character is just walking around.
-		3. Toggle via Anim Notify State: Create an Anim Notify State (e.g., ANS_MeleeHitbox) and place it across the exact swing frames of your attack montage.
-			• Notify Begin: Set the weapon hitbox collision to Query Only (No Physics Collision).
-			• Notify End: Set the collision back to No Collision and clear your array of damaged actors.
-		4. Track Hit Actors: Inside your On Component Begin Overlap event, store every Other Actor you hit inside an Array (or Set) so a single swing doesn't damage the same enemy multiple times if the hitbox leaves and re-enters their capsule.
-
-
+		-Add shield collision	
+	-Hit animations
 		-Player properties to track:
 			-If attacking
 			-If blocking
@@ -62,8 +56,6 @@ Unreal Game TODOs:
 			-If attacking
 				-If swing 3
 				-If ultimate attack
-			
-	-Hit animations
 	-Death animations
 	-https://www.youtube.com/watch?v=EQe6iyO5s0Y
 -Add capability to lock onto enemy
@@ -81,11 +73,11 @@ Unreal Game TODOs:
 -Main menu/instructions/documentation
 
 -Potential cleanup/polish tasks:
+	-Refine "slo-mo" functionality in dodging (e.g. maybe move camera angle further down so that it looks like the Player is staring up at the Enemy, and any slowed-down effect would make it look like the Player is dodging an Enemy strike from above)
 	-To make things faster-paced and more fluid, consider speeding up the play rate of some of the animations (i.e. increasing the Play Rate) and/or increasing the buffer time between new attacks. Also clean up transitions/blend out times for attacks. Also clean up movement/interpolation when attacking
 	-Maybe slightly reduce combo window time (for both regular and heavy attacks)
 	-Add "soul siphoning functionality" (i.e. the ability to repel or pull in the Player. Repel if low on health and Player health is high. Pull if high on health and Player health is low).
 		-Reduce push/pull intensity if in block mode
-	-Add an occasional "slo-mo" effect for dodging
 
 
 -Unreal Engine 5 AI Tutorials:
