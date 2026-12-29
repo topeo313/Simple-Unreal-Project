@@ -45,8 +45,6 @@ Unreal Game TODOs:
 						-Slight bonus if Player health is less than Enemy health AND Player is attacking Enemy
 						
 -Work on Player/Enemy combat
-	-Collisions
-		-Add shield collision	
 	-Hit animations
 		-Player properties to track:
 			-If attacking
@@ -60,6 +58,7 @@ Unreal Game TODOs:
 	-https://www.youtube.com/watch?v=EQe6iyO5s0Y
 -Add capability to lock onto enemy
 	-Should basically be the same movement as Blocking (just without bringing up the shield)
+	-Ideal look-at angle (X: 0 degrees, Y: 0 degrees, Z: 7.5 degrees)
 -Work on actual Level (Dark Ruins Megascans package?)
 	-Add Greystone's Ability_Q for opening pose
 	-Find corresponding opening pose for Grux/enemy (should they jump out of green mist first?)
