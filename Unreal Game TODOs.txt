@@ -54,7 +54,50 @@ Unreal Game TODOs:
 			-If attacking
 				-If swing 3
 				-If ultimate attack
-	-Death animations
+
+		-Hit animation design:
+		================================================================================
+		SOULSLIKE COMBAT INTERACTION MATRIX (UPDATED)
+		================================================================================
+		NOTE: Maybe add some sort of icon/coloring to the Enemy mesh to indicate that an block-breaking Heavy attack is coming up.
+		      Or maybe add some sort of green glow/fog coloring to the axe
+
+		[1] NORMAL ATTACK vs. IDLE / HEAVY WINDUP
+    		- Attacker: Finishes swing safely.
+    		- Defender: Takes normal damage and staggers.
+
+		[2] NORMAL ATTACK vs. NORMAL ATTACK (Simultaneous Clash)
+    		- Attacker: Takes 0 damage and staggers (attacks cancel out).
+    		- Defender: Takes 0 damage and staggers (attacks cancel out).
+
+		[3] NORMAL ATTACK vs. HEAVY ATTACK (Active Swing)
+    		- Normal Attacker: Takes moderate damage and staggers.
+    		- Heavy Attacker:  Takes 0 damage and completes swing.
+
+		[4] NORMAL ATTACK vs. STANDARD BLOCK
+    		- Attacker: Attack deflected/blocked.
+    		- Defender: Takes 0 (or minimal chip) damage; stays standing.
+
+		[5] NORMAL ATTACK vs. TIMED PARRY
+    		- Attacker: Staggered and open to a counter-attack.
+    		- Defender: Takes 0 damage; gains counter opportunity.
+
+		--------------------------------------------------------------------------------
+
+		[6] HEAVY ATTACK vs. IDLE / HEAVY WINDUP
+    		- Attacker: Finishes swing safely.
+    		- Defender: Takes heavy damage and gets knocked down.
+
+		[7] HEAVY ATTACK vs. HEAVY ATTACK (Simultaneous Clash)
+    		- Attacker: Takes 0 damage and staggers (attacks cancel out).
+    		- Defender: Takes 0 damage and staggers (attacks cancel out).
+
+		[8] HEAVY ATTACK vs. ANY BLOCK OR TIMED PARRY
+    		- Attacker: Smashes straight through guard/parry attempt.
+    		- Defender: Guard broken and staggered (takes 0 or minimal damage).
+		================================================================================
+
+	-Death animations (and/or falling animations - e.g. falling off the side of a platform)
 	-https://www.youtube.com/watch?v=EQe6iyO5s0Y
 -Add capability to lock onto enemy
 	-Should basically be the same movement as Blocking (just without bringing up the shield)
